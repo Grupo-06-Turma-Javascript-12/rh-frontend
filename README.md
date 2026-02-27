@@ -1,6 +1,6 @@
 # elevate. — Sistema de RH · Frontend
 
-> Landing page institucional do sistema de RH da **elevate.**, desenvolvida como projeto final do Grupo 06 da Turma JavaScript 12.
+> Landing page institucional do sistema de RH da **elevate.**, desenvolvida como projeto integrador do bloco 3. Grupo 06 da Turma JavaScript 12.
 
 ---
 
